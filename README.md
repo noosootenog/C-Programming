@@ -2,7 +2,7 @@
 
 Lab work for **ST5039CMD – Programming and Operating Systems** (Batch 39C), BSc (Hons) Ethical Hacking and Cybersecurity, Softwarica College of IT & E-commerce in collaboration with Coventry University.
 
-Each lab explores how C programs interact with the operating system, from compilation and linking, through process management, to how memory is laid out at runtime. Every lab folder contains the source code and a README with build instructions and key observations. Terminal screenshots are kept in each lab's `images/` folder as proof of execution, and the full written reports are collected as PDFs in [`document/`](document/).
+Each lab explores how C programs interact with the operating system, from compilation and linking, through process management, to how memory is laid out at runtime. Every lab folder contains the source code and a README with build instructions and key observations. Terminal screenshots for Labs 1, 2 and 2.1 are kept in their `images/` folders as proof of execution, and the full written reports are collected as PDFs in [`document/`](document/).
 
 ## Labs
 

@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 void print_something(void) {
-	printf("No arguments and no return");
+	printf("No arguments and no return\n");
 
 
 }

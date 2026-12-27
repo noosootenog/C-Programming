@@ -41,13 +41,13 @@ Each child returning immediately after its calculation is what prevents it from 
 In a terminal:
 
 ```text
-[parent process] Forking chidren to perform parallen calculations ...
+[parent process] Forking children to perform parallel calculations ...
 
-[CHild process 1] Math : 10 +5 = 15
-[CHild process 2] Math : 50 +25 = 75
-[CHild process 3] Math : 100 +200 = 300
+[Child process 1] Math : 10 +5 = 15
+[Child process 2] Math : 50 +25 = 75
+[Child process 3] Math : 100 +200 = 300
 
- [Parent process] All childern finshed their work. Exiting.
+ [Parent process] All children finished their work. Exiting.
 ```
 
 ## Output when piped or redirected
