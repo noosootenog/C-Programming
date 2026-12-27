@@ -14,6 +14,9 @@ Each lab explores how C programs interact with the operating system, from compil
 | 3 | Data type sizes and where variables live in memory | [`Lab-3-Data-Types`](Lab-3-Data-Types/) | [Lab README](Lab-3-Data-Types/README.md) |
 | 3.1 | Data, read-only data and text segments | [`Lab-3.1-Data-Segment`](Lab-3.1-Data-Segment/) | [Lab README](Lab-3.1-Data-Segment/README.md) |
 | 3.2 | Mapping `.bss`, heap and stack with GDB and `readelf` | [`Lab-3.2-Mapping-Address-and-GNU-Debugging`](Lab-3.2-Mapping-Address-and-GNU-Debugging/) | [Lab README](Lab-3.2-Mapping-Address-and-GNU-Debugging/README.md) |
+| 5 | Classification of C functions by arguments and return values | [`Lab-5-Functions`](Lab-5-Functions/) | [Report (PDF)](document/5.pdf) |
+| 6 | Function, process creation, execution and synchronization | [`Lab-6-Parallel-Processes`](Lab-6-Parallel-Processes/) | [Report (PDF)](document/6.pdf) |
+| 7 | Sample OS Process Control Block (PCB) table using `struct` | [`Lab-7-Process-Control-Block`](Lab-7-Process-Control-Block/) | [Report (PDF)](document/7.pdf) |
 
 ## Repository structure
 
@@ -22,6 +25,9 @@ Each lab explores how C programs interact with the operating system, from compil
 │   ├── 1.pdf
 │   ├── 2.1.pdf
 │   ├── 2.pdf
+│   ├── 5.pdf
+│   ├── 6.pdf
+│   └── 7.pdf
 ├── Lab-1-Compilation/
 │   ├── images/
 │   │   ├── image1.png
@@ -86,6 +92,18 @@ Each lab explores how C programs interact with the operating system, from compil
 │   ├── demo.c
 │   ├── gdb_commands.gdb
 │   ├── gdb_session_trimmed.log
+│   └── README.md
+├── Lab-5-Functions/
+│   ├── no_arguments_no_return.c
+│   ├── no_arguments_with_return.c
+│   ├── README.md
+│   ├── with_arguments_no_return.c
+│   └── with_arguments_with_return.c
+├── Lab-6-Parallel-Processes/
+│   ├── process_approach.c
+│   └── README.md
+├── Lab-7-Process-Control-Block/
+│   ├── PCB_Struct.c
 │   └── README.md
 ├── .gitignore
 ├── LICENSE
